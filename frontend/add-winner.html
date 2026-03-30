@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Winner</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="js/add-winner.js"></script>
+</head>
+<body>
+<div class="navbar">
+    <div>
+        <a href="eurovisions.html">Eurovisions</a>
+    </div>
+
+    <div class="nav-center">
+        <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+    </div>
+
+    <div>
+        <a href="winners.html">Winners</a>
+    </div>
+</div>
+
+<h1 class="h1" id="h1-winner">Add Winner</h1>
+
+<form id="add-winner-form" class="form">
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-year">Year: </label>
+        <input class="input-field-search" id="winner-year" type="number" min="1956" placeholder="Enter year"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-country">Country: </label>
+        <input class="input-field-search" id="winner-country" type="text" placeholder="Enter country"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-name">Name: </label>
+        <input class="input-field-search" id="winner-name" type="text" placeholder="Enter name"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-age">Age: </label>
+        <input class="input-field-search" id="winner-age" type="number" placeholder="Enter age"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-song">Song: </label>
+        <input class="input-field-search" id="winner-song" type="text" placeholder="Enter song name"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-url">Picture Link: </label>
+        <input class="input-field-search" id="winner-url" type="text" placeholder="Enter link to picture name"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="winner-description">Description: </label>
+        <textarea class="input-field-search" id="winner-description" style="width: 800px" rows="6" cols="50" placeholder="Enter description"></textarea></div>
+
+    <input type="submit" class="button" style="font-size: 30px; width: 150px" placeholder="Submit">
+</form>
+
+<div id="error-winner" class="error"></div>
+
+<footer>
+    <div class="footer">
+        <p class="p1">Created by Danaila Yoveva</p>
+        <p class="p1">Vision of Eurovision Website</p>
+    </div>
+</footer>
+
+</body>
+</html>

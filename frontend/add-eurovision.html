@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add or Edit Eurovision</title>
+    <link href="styles.css" rel="stylesheet">
+    <script defer src="js/add-eurovision.js"></script>
+</head>
+<body>
+<div class="navbar">
+    <div>
+        <a href="eurovisions.html">Eurovisions</a>
+    </div>
+
+    <div class="nav-center">
+        <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+    </div>
+
+    <div>
+        <a href="winners.html">Winners</a>
+    </div>
+</div>
+
+<h1 id="h1-title" class="h1">Add Eurovision</h1>
+
+<form id="add-eurovision-form" class="form">
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-year">Year: </label>
+        <input class="input-field-search" id="euro-year" type="number" min="1956" placeholder="Enter year" required></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-country">Country: </label>
+        <input class="input-field-search" id="euro-country" type="text" placeholder="Enter country" required></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-winner">Winner: </label>
+        <input class="input-field-search" id="euro-winner" type="text" placeholder="Enter winner"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-song">Winning song: </label>
+        <input class="input-field-search" id="euro-song" type="text" placeholder="Enter winning song"></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-first-date">First Semi-Final Date: </label>
+        <input class="input-field-search" id="euro-first-date" type="date" placeholder="Enter date" required></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-second-date">Second Semi-Final Date: </label>
+        <input class="input-field-search" id="euro-second-date" type="date" placeholder="Enter date" required></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-final-date">Final Date: </label>
+        <input class="input-field-search" id="euro-final-date" type="date" placeholder="Enter date" required></div>
+
+    <div class="attributes-line-container"><label class="p-description-text" style="font-size: 30px" for="euro-description">Description: </label>
+        <textarea class="input-field-search" id="euro-description" style="width: 800px" rows="6" cols="50" placeholder="Enter description" required></textarea></div>
+
+    <input type="submit" class="button" style="font-size: 30px; width: 150px" value="Submit">
+</form>
+<div id="error-message" class="error"></div>
+
+<footer>
+    <div class="footer">
+        <p class="p1">Created by Danaila Yoveva</p>
+        <p class="p1">Vision of Eurovision Website</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

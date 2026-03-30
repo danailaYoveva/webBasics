@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Winners list</title>
+  <link href="styles.css" rel="stylesheet">
+  <script defer src="js/all-winners.js"></script>
+</head>
+<body>
+<div class="navbar">
+  <div>
+    <a href="eurovisions.html">Eurovisions</a>
+  </div>
+
+  <div class="nav-center">
+    <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+  </div>
+
+  <div>
+    <a href="winners.html">Winners</a>
+  </div>
+</div>
+<h1 class="h1">Winners list</h1>
+<form id="search-winners" class="search-filter-container">
+  <p class="p1">Search by:</p>
+
+  <div>
+    <input id="search-year" class="input-field-search" type="number" min="1956" max="2025" placeholder="Year">
+  </div>
+  <div>
+    <input id="name-search" class="input-field-search" type="text" placeholder="Name">
+  </div>
+  <div>
+    <input type="submit" class="button" value="Search">
+  </div>
+
+
+  <a href="add-winner.html" class="add-button">+ Add Winner</a>
+
+</form>
+
+<div id="error-message-winners" class="error"></div>
+
+<div id="winners-list" class="list">
+</div>
+
+<footer>
+  <div class="footer">
+    <p class="p1">Created by Danaila Yoveva</p>
+    <p class="p1">Vision of Eurovision Website</p>
+  </div>
+</footer>
+
+</body>
+</html>

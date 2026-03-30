@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eurovision Description</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="js/eurovision-description.js"></script>
+</head>
+<body>
+<div class="navbar">
+    <div>
+        <a href="eurovisions.html">Eurovisions</a>
+    </div>
+
+    <div class="nav-center">
+        <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+    </div>
+
+    <div>
+        <a href="winners.html">Winners</a>
+    </div>
+</div>
+<div class="eurovision-description-container-second" style="flex-direction: row; justify-content: flex-end; align-items: flex-end" >
+    <a id="edit" class="add-button">* Edit Eurovision</a>
+    <button onclick="deleteEurovision()" class="add-button">- Delete Eurovision</button>
+</div>
+<div class="eurovision-description-container">
+    <img class="img-euro-description" src="pictures/eurovision-2025.jpg">
+    <h1 id="heading-description" class="h1"></h1>
+    <p id="description-text" class="p-description-text"></p>
+</div>
+<div style="display:flex; flex-direction: row; column-gap: 150px">
+    <div class="eurovision-description-container-second">
+        <div class="attributes-line-container"> <p class="p-description-text">Winner: </p> <p id="winner" class="p-description-text"> </p> </div>
+        <div class="attributes-line-container"> <p class="p-description-text">Winning Song: </p> <p id="song" class="p-description-text"> </p> </div>
+        <div class="attributes-line-container"> <p class="p-description-text">First-Semi Final date: </p> <p id="first-date" class="p-description-text">  </p> </div>
+        <div class="attributes-line-container"> <p class="p-description-text">Second-Semi Final date: </p> <p id="second-date" class="p-description-text"> </p> </div>
+        <div class="attributes-line-container"> <p class="p-description-text">Final date: </p> <p id="final-date" class="p-description-text"> </p> </div>
+        <div class="attributes-line-container"> <p class="p-description-text">Songs: </p> </div>
+    </div>
+</div>
+
+<div class="table-container">
+    <a id="add-song" class="add-button" >+ Add Song</a>
+<table id="song-table" class="song-table">
+    <tr>
+        <th class="p1" style="color: #2E236C; padding: 20px 120px; font-size: 26px">Song Title</th>
+        <th class="p1" style="color: #2E236C; padding: 20px 120px; font-size: 26px">Artist name</th>
+        <th class="p1" style="color: #2E236C; padding: 20px 120px; font-size: 26px">Options</th>
+    </tr>
+
+</table>
+</div>
+
+<footer>
+    <div class="footer">
+        <p class="p1">Created by Danaila Yoveva</p>
+        <p class="p1">Vision of Eurovision Website</p>
+    </div>
+</footer>
+</body>
+</html>

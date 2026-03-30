@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add/Edit song</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="js/add-song.js"></script>
+</head>
+<body>
+<div class="navbar">
+    <div>
+        <a href="eurovisions.html">Eurovisions</a>
+    </div>
+
+    <div class="nav-center">
+        <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+    </div>
+
+    <div>
+        <a href="winners.html">Winners</a>
+    </div>
+</div>
+
+<h1 class="h1" id="h1-song">Add Song</h1>
+
+<form id="add-song-form" class="form">
+    <div class="attributes-line-container">
+        <label  class="p-description-text" style="font-size: 30px" for="song-title">Song title:</label>
+        <input type="text" class="input-field-search" id="song-title" placeholder="Enter song title">
+    </div>
+    <div class="attributes-line-container">
+        <label  class="p-description-text" style="font-size: 30px" for="song-artist-name">Artist name:</label>
+        <input type="text" class="input-field-search" id="song-artist-name" placeholder="Enter name of artist">
+    </div>
+    <input type="submit" class="button" style="font-size: 30px; width: 150px" placeholder="Submit">
+</form>
+
+<div id="error-song" class="error"></div>
+
+<footer>
+    <div class="footer">
+        <p class="p1">Created by Danaila Yoveva</p>
+        <p class="p1">Vision of Eurovision Website</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Winner Description</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="js/winner-description.js"></script>
+</head>
+<body>
+<div class="navbar">
+    <div>
+        <a href="eurovisions.html">Eurovisions</a>
+    </div>
+
+    <div class="nav-center">
+        <img href="home-page.html" src="logo-WebBasics-fixed-removebg-preview.png" alt="Logo">
+    </div>
+
+    <div>
+        <a href="winners.html">Winners</a>
+    </div>
+</div>
+<div class="eurovision-description-container-second" style="flex-direction: row; justify-content: flex-end; align-items: flex-end" >
+    <a id="edit-winner" class="add-button">* Edit Winner</a>
+    <a onclick="deleteWinner()" class="add-button">- Delete Winner</a>
+</div>
+<div class="winner-description-container">
+    <img class="img-winner" id="winner-photo" alt="Winner picture">
+    <div class="winner-description-container-text">
+        <h1 class="h1" id="singer-name"></h1>
+            <div class="attributes-line-container"> <p class="smaller-text-winner-description">Country: </p> <p class="smaller-text-winner-description" id="winner-country"> </p> </div>
+            <div class="attributes-line-container"> <p class="p-description-text">Winning Song: </p> <p class="p-description-text" id="winner-song-name"></p> </div>
+            <div class="attributes-line-container"> <p class="p-description-text">Age: </p> <p class="p-description-text" id="winner-age"></p> </div>
+            <p class="p-description-text" id="winner-description"></p>
+    </div>
+</div>
+<footer>
+    <div class="footer">
+        <p class="p1">Created by Danaila Yoveva</p>
+        <p class="p1">Vision of Eurovision Website</p>
+    </div>
+</footer>
+
+</body>
+</html>
